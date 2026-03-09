@@ -1,0 +1,29 @@
+{
+  "name": "browserbase-scraper",
+  "version": "1.0.0",
+  "description": "Scrape Cloudflare-protected websites using Stagehand + Browserbase cloud browsers with AI-powered extraction",
+  "type": "module",
+  "keywords": [
+    "openclaw",
+    "skill",
+    "browserbase",
+    "stagehand",
+    "scraping",
+    "cloudflare",
+    "web-scraping",
+    "ai-extraction"
+  ],
+  "author": "wirelessjoe",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wirelessjoe/browserbase-scraper-skill"
+  },
+  "dependencies": {
+    "@browserbasehq/stagehand": "^1.0.0",
+    "zod": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
